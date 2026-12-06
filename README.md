@@ -4,7 +4,7 @@ A simple personal profile card built using HTML and CSS.
 
 ## Preview
 
-![Profile Card](images/4.jpg)
+![Personal Profile Card](screenshot.png)
 
 ## Technologies Used
 
@@ -13,24 +13,23 @@ A simple personal profile card built using HTML and CSS.
 
 ## Features
 
-- Minimal and clean design
+- Clean and minimal design
 - Profile image and introduction
 - Navigation menu
-- Simple and organized layout
+- Organized layout
 
 ## Project Structure
 
-personal-profile-card/
-├── images/
-├── index.html
-├── style.css
-└── README.md
+- `index.html` - Main HTML structure
+- `style.css` - Styling and layout
+- `images/` - Project images
+- `screenshot.png` - Project preview
 
 ## How to Run
 
 1. Clone this repository.
 2. Open the project folder.
-3. Open index.html in your browser.
+3. Open `index.html` in your browser.
 
 ## Author
 
